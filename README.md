@@ -73,4 +73,4 @@ More, with pictures and the story behind each one: **[all projects](https://toma
 
 ### 📫 Get in touch
 
-Write to me on [LinkedIn](https://www.linkedin.com/in/tomasz-grzeskowiak), or find my email on [my portfolio](https://tomasz-grzeskowiak.github.io/).
+Write to me on [LinkedIn](https://www.linkedin.com/in/tomasz-grzeskowiak), or check out [my portfolio](https://tomasz-grzeskowiak.github.io/).
